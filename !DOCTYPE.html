@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Árbol Genealógico Angel Du$t</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .tree {
+      text-align: center;
+      max-width: 900px;
+    }
+
+    .node {
+      display: inline-block;
+      padding: 6px 12px;
+      margin: 4px;
+      border-radius: 999px;
+      border: 1px solid #4b5563;
+      font-size: 14px;
+      white-space: nowrap;
+      background: #020617;
+    }
+
+    .node.main {
+      border-color: #f97316;
+      box-shadow: 0 0 18px rgba(249, 115, 22, 0.3);
+    }
+
+    .node.band {
+      border-color: #38bdf8;
+    }
+
+    .node.member {
+      border-color: #a855f7;
+    }
+
+    .node.project {
+      border-color: #22c55e;
+    }
+
+    .node small {
+      display: block;
+      font-size: 11px;
+      color: #9ca3af;
+      margin-top: 2px;
+      white-space: normal;
+    }
+
+    .level {
+      margin: 14px 0;
+    }
+
+    .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #9ca3af;
+      margin-bottom: 4px;
+    }
+
+    .group {
+      margin: 6px 0;
+    }
+
+    .lines {
+      height: 20px;
+      position: relative;
+    }
+
+    .lines::before,
+    .lines::after {
+      content: "";
+      position: relative;
+      display: inline-block;
+      border-top: 1px solid #4b5563;
+      width: 140px;
+      margin: 0 8px;
+      top: 9px;
+    }
+  </style>
+</head>
+<body>
+  <div class="tree">
+    <!-- Escena -->
+    <div class="level">
+      <div class="label">Escena</div>
+      <span class="node band">Escena Hardcore / Punk – Baltimore</span>
+    </div>
+
+    <div class="lines"></div>
+
+    <!-- Banda principal -->
+    <div class="level">
+      <div class="label">Banda principal</div>
+      <span class="node main">Angel Du$t</span>
+    </div>
+
+    <div class="lines"></div>
+
+    <!-- Bandas de origen / relacionadas -->
+    <div class="level">
+      <div class="label">Bandas de origen y escena cercana</div>
+      <div class="group">
+        <span class="node band">Trapped Under Ice</span>
+        <span class="node band">Turnstile</span>
+        <span class="node band">Diamond Youth</span>
+        <span class="node band">Mindset</span>
+        <span class="node band">Sai Nam</span>
+        <span class="node band">Praise</span>
+      </div>
+    </div>
+
+    <div class="lines"></div>
+
+    <!-- Miembros clave -->
+    <div class="level">
+      <div class="label">Miembros (históricos / clave)</div>
+
+      <div class="group">
+        <span class="node member">
+          Justice Tripp – voz
+          <small>Angel Du$t / Trapped Under Ice / Warfare / Cold Mega</small>
+        </span>
+      </div>
+
+      <div class="group">
+        <span class="node member">
+          Daniel Fang – batería
+          <small>Angel Du$t / Turnstile / Praise</small>
+        </span>
+
+        <span class="node member">
+          Brendan Yates – guitarra (Angel Du$t), voz (Turnstile)
+          <small>Angel Du$t / Turnstile</small>
+        </span>
+
+        <span class="node member">
+          Pat McCrory – guitarra
+          <small>Angel Du$t / Turnstile</small>
+        </span>
+      </div>
+
+      <div class="group">
+        <span class="node member">
+          Nicholas Heitman – bajo
+          <small>Angel Du$t (formación inicial)</small>
+        </span>
+
+        <span class="node member">
+          Steve Marino – guitarra / bajo
+          <small>Angel Du$t (formación reciente)</small>
+        </span>
+
+        <span class="node member">
+          Zechariah Ghosttribe – bajo
+          <small>Angel Du$t (formación reciente)</small>
+        </span>
+
+        <span class="node member">
+          Tommy Cantwell – batería
+          <small>Angel Du$t (tours / etapa 2023–2025)</small>
+        </span>
+      </div>
+    </div>
+
+    <div class="lines"></div>
+
+    <!-- Otros proyectos conectados -->
+    <div class="level">
+      <div class="label">Otros proyectos conectados</div>
+      <div class="group">
+        <span class="node project">Warfare (Justice)</span>
+        <span class="node project">Cold Mega (Justice – solista)</span>
+        <span class="node project">
+          Pop Wig Records
+          <small>Sello fundado por Justice Tripp, Daniel Fang y Brendan Yates</small>
+        </span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
